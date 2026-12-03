@@ -1,0 +1,124 @@
+{
+  "dataset": "citeseer",
+  "configuration": "appnp64_l2",
+  "seed": 1019,
+  "smoke": false,
+  "model_settings": {
+    "input_size": 3703,
+    "class_count": 6,
+    "hidden_size": 64,
+    "dropout": 0.5,
+    "input_dropout": 0.5,
+    "bias": true,
+    "propagation_steps": 10,
+    "restart": 0.1
+  },
+  "training": {
+    "epochs": 1000,
+    "patience": 100,
+    "learning_rate": 0.01,
+    "weight_decay": 0.05,
+    "checkpoint_metric": "accuracy",
+    "balanced_validation": true
+  },
+  "statistics": {
+    "nodes": 3312,
+    "features": 3703,
+    "classes": 6,
+    "input_link_rows": 4715,
+    "undirected_edges_without_self_loops": 4536,
+    "source_sha256": {
+      "node": "0c5dec749ff43f317e9df992bd1a1ee2106d64251ee2337eb5f78971bf9e9898",
+      "link": "c6069e44df3fbd67ffabe4aa0af8d9e3d6c371af01c8663d9a91680a5e9119b9"
+    }
+  },
+  "classes": [
+    "AI",
+    "Agents",
+    "DB",
+    "HCI",
+    "IR",
+    "ML"
+  ],
+  "split_sizes": {
+    "train": 120,
+    "val": 1992,
+    "test": 1200
+  },
+  "best_epoch": 37,
+  "epochs_run": 137,
+  "validation": {
+    "epoch": 37,
+    "train_objective": 1.5419601202011108,
+    "train_loss": 1.1293390989303589,
+    "val_loss": 1.4571363925933838,
+    "train_accuracy": 0.9083333611488342,
+    "val_accuracy": 0.6793643832206726
+  },
+  "training_seconds": null,
+  "feature_weighting": "L2 row normalization",
+  "checkpoint_rule": "maximum macro validation accuracy; tie minimum macro cross-entropy",
+  "environment": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "numpy": "2.0.2",
+    "device": "cpu",
+    "threads": 2
+  },
+  "test": {
+    "accuracy": 0.6275,
+    "macro_precision": 0.6196045217934864,
+    "macro_recall": 0.6275,
+    "macro_f1": 0.6124195285075217,
+    "confusion_matrix": [
+      [
+        60,
+        53,
+        27,
+        14,
+        13,
+        33
+      ],
+      [
+        7,
+        178,
+        5,
+        7,
+        1,
+        2
+      ],
+      [
+        8,
+        9,
+        138,
+        4,
+        30,
+        11
+      ],
+      [
+        2,
+        27,
+        12,
+        135,
+        22,
+        2
+      ],
+      [
+        2,
+        10,
+        8,
+        11,
+        158,
+        11
+      ],
+      [
+        55,
+        15,
+        12,
+        6,
+        28,
+        84
+      ]
+    ]
+  }
+}

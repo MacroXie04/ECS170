@@ -123,8 +123,13 @@ def main():
     args = parser.parse_args()
     torch.set_num_threads(2)
     results = []
-    for name in DATASETS:
+    for name in ["cora", "pubmed"]:
         results.append(audit_dataset(args.data, args.output, name))
+    baseline = audit_dataset(args.data, args.output / "baselines", "citeseer")
+    baseline["dataset"] = "citeseer_gcn_baseline"
+    results.append(baseline)
+    from audit_stage5_appnp import audit_appnp
+    results.append(audit_appnp(args.data, args.output))
     write_json(args.output / "audit.json", {"status": "passed", "datasets": results})
 
 

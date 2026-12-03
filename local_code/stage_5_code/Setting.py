@@ -333,7 +333,8 @@ def plot_learning_curves(output, dataset_names):
     figure, axes = plt.subplots(2, len(dataset_names), figsize=(11, 5.6), squeeze=False, layout="constrained")
     for column, name in enumerate(dataset_names):
         selection = json.loads((output / name / "selection.json").read_text())
-        seed = final_seeds(name)[0]
+        seeds = selection.get("seeds", final_seeds(name))
+        seed = seeds[0]
         path = output / name / selection["selected"] / f"seed_{seed}"
         record = json.loads((path / "record.json").read_text())
         with (path / "history.csv").open() as file:
@@ -374,7 +375,8 @@ def plot_embeddings(output, dataset_names):
     for column, name in enumerate(dataset_names):
         dataset_path = output / name
         selection = json.loads((dataset_path / "selection.json").read_text())
-        seed = final_seeds(name)[0]
+        seeds = selection.get("seeds", final_seeds(name))
+        seed = seeds[0]
         path = dataset_path / selection["selected"] / f"seed_{seed}"
         record = json.loads((path / "record.json").read_text())
         with np.load(path / "embeddings.npz") as saved:

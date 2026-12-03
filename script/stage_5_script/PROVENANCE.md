@@ -37,3 +37,20 @@ symmetric degree normalization and sparse conversion. Changes are:
 
 The GCN layers and experiment workflow are implemented in PyTorch in this branch.
 No PyTorch Geometric, DGL, pre-trained GCN or external model checkpoint is used.
+
+## Retained Citeseer variant
+
+Section 14, slide 15 lists APPNP among GNN variants; slides 13 and 16 describe
+graph propagation and node-classification readouts. The retained Citeseer model
+implements the APPNP recurrence directly with PyTorch sparse operations:
+
+- [Klicpera et al., Predict then Propagate, ICLR 2019](https://arxiv.org/abs/1810.05997).
+- [Authors' reference implementation](https://github.com/gasteigerjo/ppnp),
+  consulted for the propagation equation and dropout/regularization settings.
+
+The final branch retains its own GCN implementation and Citeseer GCN baseline.
+APPNP is identified explicitly in the code, results and report. Its L2-normalized
+input uses the original feature values retained by the adapted loader. No
+external checkpoint, extra real training label, pseudo label or feature graph
+is used in the retained model. Exploratory test comparisons and their limits
+are recorded in `result/stage_5_result/experiment_history.json`.

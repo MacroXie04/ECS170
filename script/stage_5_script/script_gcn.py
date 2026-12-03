@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
 from local_code.stage_5_code.Dataset_Loader_Node_Classification import Dataset_Loader
+from local_code.stage_5_code.Setting_APPNP import Setting_APPNP
 from local_code.stage_5_code.Setting import DATASETS, Setting, plot_embeddings, plot_learning_curves, write_comparison
 
 
@@ -35,10 +36,18 @@ def main():
         if args.phase == "plot":
             continue
         graph = Dataset_Loader(args.data, name).load()
+        dataset_runner = runner
+        if name == "citeseer":
+            baseline_runner = Setting(args.output / "baselines", args.smoke, args.resume)
+            if args.phase in ["train", "all"]:
+                baseline_runner.train_dataset(graph)
+            if args.phase in ["evaluate", "all"]:
+                baseline_runner.evaluate_dataset(graph)
+            dataset_runner = Setting_APPNP(args.output, args.smoke, args.resume)
         if args.phase in ["train", "all"]:
-            runner.train_dataset(graph)
+            dataset_runner.train_dataset(graph)
         if args.phase in ["evaluate", "all"]:
-            runner.evaluate_dataset(graph)
+            dataset_runner.evaluate_dataset(graph)
     plot_learning_curves(args.output, dataset_names)
     if args.phase in ["evaluate", "all", "plot"]:
         plot_embeddings(args.output, dataset_names)

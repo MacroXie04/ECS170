@@ -60,6 +60,7 @@ class Dataset_Loader(dataset):
         features = np.stack(feature_rows)
         if not np.isfinite(features).all() or np.any(features < 0):
             raise ValueError("Features must be finite and nonnegative")
+        raw_features = features.copy()
         row_sums = features.sum(axis=1, keepdims=True)
         row_sums[row_sums == 0] = 1.0
         features = features / row_sums
@@ -108,6 +109,7 @@ class Dataset_Loader(dataset):
         return {
             "name": self.dataset_name,
             "features": torch.from_numpy(features),
+            "raw_features": torch.from_numpy(raw_features),
             "labels": torch.tensor(labels, dtype=torch.long),
             "adjacency": torch_adjacency,
             "node_ids": np.asarray(node_ids),

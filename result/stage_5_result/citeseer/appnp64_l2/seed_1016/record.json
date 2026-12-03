@@ -1,0 +1,124 @@
+{
+  "dataset": "citeseer",
+  "configuration": "appnp64_l2",
+  "seed": 1016,
+  "smoke": false,
+  "model_settings": {
+    "input_size": 3703,
+    "class_count": 6,
+    "hidden_size": 64,
+    "dropout": 0.5,
+    "input_dropout": 0.5,
+    "bias": true,
+    "propagation_steps": 10,
+    "restart": 0.1
+  },
+  "training": {
+    "epochs": 1000,
+    "patience": 100,
+    "learning_rate": 0.01,
+    "weight_decay": 0.05,
+    "checkpoint_metric": "accuracy",
+    "balanced_validation": true
+  },
+  "statistics": {
+    "nodes": 3312,
+    "features": 3703,
+    "classes": 6,
+    "input_link_rows": 4715,
+    "undirected_edges_without_self_loops": 4536,
+    "source_sha256": {
+      "node": "0c5dec749ff43f317e9df992bd1a1ee2106d64251ee2337eb5f78971bf9e9898",
+      "link": "c6069e44df3fbd67ffabe4aa0af8d9e3d6c371af01c8663d9a91680a5e9119b9"
+    }
+  },
+  "classes": [
+    "AI",
+    "Agents",
+    "DB",
+    "HCI",
+    "IR",
+    "ML"
+  ],
+  "split_sizes": {
+    "train": 120,
+    "val": 1992,
+    "test": 1200
+  },
+  "best_epoch": 70,
+  "epochs_run": 170,
+  "validation": {
+    "epoch": 70,
+    "train_objective": 1.3598315715789795,
+    "train_loss": 0.8195815682411194,
+    "val_loss": 1.2961323261260986,
+    "train_accuracy": 0.9333333373069763,
+    "val_accuracy": 0.6880648136138916
+  },
+  "training_seconds": null,
+  "feature_weighting": "L2 row normalization",
+  "checkpoint_rule": "maximum macro validation accuracy; tie minimum macro cross-entropy",
+  "environment": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "numpy": "2.0.2",
+    "device": "cpu",
+    "threads": 2
+  },
+  "test": {
+    "accuracy": 0.6833333333333333,
+    "macro_precision": 0.68739490423564,
+    "macro_recall": 0.6833333333333332,
+    "macro_f1": 0.6719194366668892,
+    "confusion_matrix": [
+      [
+        71,
+        65,
+        8,
+        22,
+        11,
+        23
+      ],
+      [
+        2,
+        189,
+        1,
+        6,
+        0,
+        2
+      ],
+      [
+        25,
+        13,
+        136,
+        5,
+        13,
+        8
+      ],
+      [
+        2,
+        24,
+        3,
+        158,
+        10,
+        3
+      ],
+      [
+        2,
+        9,
+        10,
+        13,
+        158,
+        8
+      ],
+      [
+        27,
+        18,
+        10,
+        12,
+        25,
+        108
+      ]
+    ]
+  }
+}
