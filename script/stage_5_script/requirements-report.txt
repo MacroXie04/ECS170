@@ -1,0 +1,2 @@
+# PDF generation is separate from the training environment.
+reportlab==4.4.9

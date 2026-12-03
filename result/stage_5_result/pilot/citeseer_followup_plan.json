@@ -1,0 +1,32 @@
+{
+  "reason": "The 200-epoch Citeseer pilot selected no_dropout and reached 66.1083% mean test accuracy. Its three tuning runs all reached minimum validation loss at epoch 200. Extend the training horizon, keep other model and selection rules fixed, and use a new prescribed seed family.",
+  "dataset": "citeseer",
+  "max_epochs": 500,
+  "patience": 30,
+  "tuning_seeds": [
+    270,
+    271,
+    272
+  ],
+  "final_seeds": [
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279
+  ],
+  "configurations": [
+    "baseline",
+    "hidden32",
+    "depth3",
+    "no_dropout",
+    "no_edges"
+  ],
+  "selection": "Highest mean validation accuracy, then lowest mean validation loss. no_edges is excluded.",
+  "test_evaluation": "Only after all models are trained and the validation selection is saved."
+}

@@ -1,0 +1,52 @@
+{
+  "selected": "hidden64",
+  "tuning_seeds": [
+    370,
+    371,
+    372
+  ],
+  "rule": "highest mean validation accuracy; ties use lowest mean validation loss",
+  "test_used_for_selection": false,
+  "comparisons": [
+    {
+      "configuration": "baseline",
+      "mean_val_accuracy": 0.6609195272127787,
+      "mean_val_loss": 1.0411800742149353
+    },
+    {
+      "configuration": "hidden32",
+      "mean_val_accuracy": 0.6609195272127787,
+      "mean_val_loss": 1.0355001091957092
+    },
+    {
+      "configuration": "depth3",
+      "mean_val_accuracy": 0.6417624751726786,
+      "mean_val_loss": 1.0331336458524067
+    },
+    {
+      "configuration": "no_dropout",
+      "mean_val_accuracy": 0.6628352403640747,
+      "mean_val_loss": 1.0362411141395569
+    },
+    {
+      "configuration": "no_edges",
+      "mean_val_accuracy": 0.522988498210907,
+      "mean_val_loss": 1.3442887862523396
+    },
+    {
+      "configuration": "hidden64",
+      "mean_val_accuracy": 0.6724138061205546,
+      "mean_val_loss": 1.034931441148122
+    },
+    {
+      "configuration": "low_l2",
+      "mean_val_accuracy": 0.6417624553044637,
+      "mean_val_loss": 1.0493780771891277
+    },
+    {
+      "configuration": "tfidf",
+      "mean_val_accuracy": 0.6494252880414327,
+      "mean_val_loss": 1.1120208104451497
+    }
+  ]
+}

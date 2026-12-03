@@ -1,0 +1,123 @@
+{
+  "dataset": "citeseer",
+  "configuration": "no_edges",
+  "seed": 372,
+  "smoke": false,
+  "model_settings": {
+    "input_size": 3703,
+    "class_count": 6,
+    "hidden_size": 16,
+    "depth": 2,
+    "dropout": 0.5
+  },
+  "use_edges": false,
+  "optimizer": "Adam",
+  "learning_rate": 0.01,
+  "first_layer_l2": 0.0005,
+  "max_epochs": 500,
+  "patience": 30,
+  "feature_weighting": "row_normalized",
+  "input_representation": "sparse_coo",
+  "checkpoint_rule": "minimum validation cross-entropy",
+  "best_epoch": 343,
+  "epochs_run": 373,
+  "validation": {
+    "epoch": 343,
+    "train_objective": 0.5523448586463928,
+    "train_loss": 0.08519753813743591,
+    "val_loss": 1.301406741142273,
+    "train_accuracy": 1.0,
+    "val_accuracy": 0.568965494632721
+  },
+  "training_seconds": 13.623055459,
+  "split_sizes": {
+    "train": 120,
+    "val": 174,
+    "test": 1200
+  },
+  "statistics": {
+    "nodes": 3312,
+    "features": 3703,
+    "classes": 6,
+    "input_link_rows": 4715,
+    "undirected_edges_without_self_loops": 4536,
+    "source_sha256": {
+      "node": "0c5dec749ff43f317e9df992bd1a1ee2106d64251ee2337eb5f78971bf9e9898",
+      "link": "c6069e44df3fbd67ffabe4aa0af8d9e3d6c371af01c8663d9a91680a5e9119b9"
+    }
+  },
+  "classes": [
+    "AI",
+    "Agents",
+    "DB",
+    "HCI",
+    "IR",
+    "ML"
+  ],
+  "threads": 2,
+  "environment": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "sklearn": "1.6.1",
+    "device": "cpu"
+  },
+  "test": {
+    "accuracy": 0.5866666666666667,
+    "macro_precision": 0.5918553708304338,
+    "macro_recall": 0.5866666666666668,
+    "macro_f1": 0.5820886395867497,
+    "confusion_matrix": [
+      [
+        70,
+        35,
+        11,
+        17,
+        14,
+        53
+      ],
+      [
+        9,
+        142,
+        9,
+        4,
+        14,
+        22
+      ],
+      [
+        15,
+        12,
+        132,
+        1,
+        19,
+        21
+      ],
+      [
+        11,
+        15,
+        15,
+        103,
+        35,
+        21
+      ],
+      [
+        9,
+        3,
+        30,
+        10,
+        134,
+        14
+      ],
+      [
+        25,
+        17,
+        8,
+        10,
+        17,
+        123
+      ]
+    ],
+    "loss": 1.2684565782546997
+  }
+}

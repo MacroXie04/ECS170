@@ -1,0 +1,97 @@
+{
+  "final": {
+    "configuration": "hidden64",
+    "runs": 10,
+    "seeds": [
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379
+    ],
+    "accuracy": {
+      "mean": 0.6648333333333334,
+      "sd": 0.019813170579063337,
+      "sem": 0.0062654746699277375
+    },
+    "macro_precision": {
+      "mean": 0.6630891975352443,
+      "sd": 0.019765446907491966,
+      "sem": 0.006250383119880602
+    },
+    "macro_recall": {
+      "mean": 0.6648333333333334,
+      "sd": 0.019813170579063392,
+      "sem": 0.006265474669927756
+    },
+    "macro_f1": {
+      "mean": 0.6593709979516497,
+      "sd": 0.019975278920787487,
+      "sem": 0.00631673782868386
+    }
+  },
+  "ablations": [
+    {
+      "configuration": "baseline",
+      "mean_val_accuracy": 0.6609195272127787,
+      "mean_val_loss": 1.0411800742149353,
+      "test_accuracy_mean": 0.6619444444444444,
+      "runs": 3
+    },
+    {
+      "configuration": "hidden32",
+      "mean_val_accuracy": 0.6609195272127787,
+      "mean_val_loss": 1.0355001091957092,
+      "test_accuracy_mean": 0.6613888888888889,
+      "runs": 3
+    },
+    {
+      "configuration": "depth3",
+      "mean_val_accuracy": 0.6417624751726786,
+      "mean_val_loss": 1.0331336458524067,
+      "test_accuracy_mean": 0.6438888888888888,
+      "runs": 3
+    },
+    {
+      "configuration": "no_dropout",
+      "mean_val_accuracy": 0.6628352403640747,
+      "mean_val_loss": 1.0362411141395569,
+      "test_accuracy_mean": 0.6622222222222223,
+      "runs": 3
+    },
+    {
+      "configuration": "no_edges",
+      "mean_val_accuracy": 0.522988498210907,
+      "mean_val_loss": 1.3442887862523396,
+      "test_accuracy_mean": 0.5477777777777778,
+      "runs": 3
+    },
+    {
+      "configuration": "hidden64",
+      "mean_val_accuracy": 0.6724138061205546,
+      "mean_val_loss": 1.034931441148122,
+      "test_accuracy_mean": 0.6672222222222222,
+      "runs": 3
+    },
+    {
+      "configuration": "low_l2",
+      "mean_val_accuracy": 0.6417624553044637,
+      "mean_val_loss": 1.0493780771891277,
+      "test_accuracy_mean": 0.6552777777777777,
+      "runs": 3
+    },
+    {
+      "configuration": "tfidf",
+      "mean_val_accuracy": 0.6494252880414327,
+      "mean_val_loss": 1.1120208104451497,
+      "test_accuracy_mean": 0.6508333333333334,
+      "runs": 3
+    }
+  ],
+  "test_used_for_selection": false
+}

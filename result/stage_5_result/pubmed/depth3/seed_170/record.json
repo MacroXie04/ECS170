@@ -1,0 +1,86 @@
+{
+  "dataset": "pubmed",
+  "configuration": "depth3",
+  "seed": 170,
+  "smoke": false,
+  "model_settings": {
+    "input_size": 500,
+    "class_count": 3,
+    "hidden_size": 16,
+    "depth": 3,
+    "dropout": 0.5
+  },
+  "use_edges": true,
+  "optimizer": "Adam",
+  "learning_rate": 0.01,
+  "first_layer_l2": 0.0005,
+  "max_epochs": 200,
+  "patience": 30,
+  "checkpoint_rule": "minimum validation cross-entropy",
+  "best_epoch": 48,
+  "epochs_run": 78,
+  "validation": {
+    "epoch": 48,
+    "train_objective": 0.38490933179855347,
+    "train_loss": 0.2114807516336441,
+    "val_loss": 0.5976679921150208,
+    "train_accuracy": 0.9833333492279053,
+    "val_accuracy": 0.7799999713897705
+  },
+  "training_seconds": 2.7818237080000188,
+  "split_sizes": {
+    "train": 60,
+    "val": 500,
+    "test": 600
+  },
+  "statistics": {
+    "nodes": 19717,
+    "features": 500,
+    "classes": 3,
+    "input_link_rows": 44324,
+    "undirected_edges_without_self_loops": 44324,
+    "source_sha256": {
+      "node": "971f5ca73b7c1b514856fc770f66d4af884edfa5ec1c157acdc1cee19ab9f8f1",
+      "link": "bc562730d6a8f0ac852a99477554874c7cb9debe5ff7045c8a88ce93cc0d447f"
+    }
+  },
+  "classes": [
+    "0",
+    "1",
+    "2"
+  ],
+  "threads": 2,
+  "environment": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "sklearn": "1.6.1",
+    "device": "cpu"
+  },
+  "test": {
+    "accuracy": 0.775,
+    "macro_precision": 0.7806746031746031,
+    "macro_recall": 0.775,
+    "macro_f1": 0.7705384859043396,
+    "confusion_matrix": [
+      [
+        163,
+        16,
+        21
+      ],
+      [
+        15,
+        179,
+        6
+      ],
+      [
+        32,
+        45,
+        123
+      ]
+    ],
+    "loss": 0.5912383794784546
+  },
+  "input_representation": "dense"
+}

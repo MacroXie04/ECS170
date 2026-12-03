@@ -1,0 +1,44 @@
+{
+  "reason": "Random validation had only 6, 2 and 7 AI-class nodes in the 270-272 tuning splits; the course test has 200 per class. Make validation class-balanced, using 29 remaining nodes per class (174 total). Keep prescribed train/test counts unchanged.",
+  "prior_test_means_percent": {
+    "200_epochs": 66.1083333333,
+    "500_epochs_random_validation": 65.7416666667
+  },
+  "seeds": [
+    370,
+    371,
+    372,
+    373,
+    374,
+    375,
+    376,
+    377,
+    378,
+    379
+  ],
+  "tuning_seeds": [
+    370,
+    371,
+    372
+  ],
+  "max_epochs": 500,
+  "patience": 30,
+  "configurations": [
+    "baseline",
+    "hidden32",
+    "depth3",
+    "no_dropout",
+    "no_edges",
+    "hidden64",
+    "low_l2",
+    "tfidf"
+  ],
+  "additional_variants": {
+    "hidden64": "hidden width 64",
+    "low_l2": "hidden32 with L2 0.00005",
+    "tfidf": "hidden32 with smoothed IDF features, fit without labels"
+  },
+  "selection": "Highest mean validation accuracy; tie lower mean validation loss; no_edges excluded",
+  "test": "Only after validation selection and all ten selected runs complete. Report all ten, including any unfavorable result.",
+  "input_representation": "Sparse COO features and sparse feature dropout, applied before final test evaluation. Sparse/dense convolution equivalence is unit-tested."
+}
