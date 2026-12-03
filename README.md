@@ -1,4 +1,4 @@
-# ECS 170 — Stage 2 and Stage 3 team implementations
+# ECS 170 course project
 
 ## Stage 3
 
@@ -157,3 +157,31 @@ Stage 4 implements IMDb sentiment classification and short-joke generation with 
 See [the Stage 4 guide](script/stage_4_script/README.md) for data preparation, training/resume, inference, tests, result verification, and report generation. Instructor datasets, checkpoints, and the private report PDF remain local and are excluded from Git.
 
 The [generation optimization follow-up](script/stage_4_script/GENERATION_OPTIMIZATION.md) adds a more coherent decoding profile and documents its memorization/generalization tradeoff.
+
+
+## Stage 5: GCN node classification
+
+The [Stage 5 implementation](local_code/stage_5_code/) trains a two-layer GCN
+and a three-layer comparison on Cora, CiteSeer, and PubMed. It uses the
+instructor's `stage_5_data.zip` from the sibling course folder's
+`Project/Datasets/` directory. The fixed class-balanced train/test counts
+follow the dataset instructions; validation nodes are disjoint and used for
+checkpoint selection. See the implementation README for the full protocol.
+
+```bash
+python -m pip install -r local_code/stage_5_code/requirements.txt
+python run_stage5.py --device cpu
+```
+
+The saved six-run [results](result/stage_5_result/) include exact split indices,
+loss plots, settings, and test metrics. The course report is kept separately in
+`../Project/Stage 5/`. To rebuild a report, install `python-docx` and provide
+current team information in a local JSON file outside this public repository.
+That file needs `team_name` and a `members` list; each member needs `name`,
+`student_id`, and `email` string fields.
+
+```bash
+python script/stage_5_report/build_report.py --team-json /path/to/team.json --code-url URL
+```
+
+The code URL must point to an accessible published copy before submission.
