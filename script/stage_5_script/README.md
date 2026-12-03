@@ -92,13 +92,6 @@ partitions and checkpoint rules, and recomputes metrics and embeddings.
 
 The four-page PDF and local team-information JSON remain in the separate
 `ECS170_Stage5Report` folder beside the checkout. Student IDs are not committed.
-To rebuild after a successful audit:
-
-```bash
-python -m pip install -r script/stage_5_script/requirements-report.txt
-python script/stage_5_script/build_report.py --team-info /path/to/team_info.json --output /path/to/ECS170_Stage5_Report_ZzW.pdf
-```
-
 The report distinguishes GCN from APPNP, states the remaining accuracy gap,
 and includes architecture, settings, learning curves, metrics, ablations,
 embeddings, references and the branch's source-code link.
