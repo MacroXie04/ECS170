@@ -1,15 +1,13 @@
 name: Full Stage 2 team training
 
 on:
-  pull_request:
-    branches: [Dev, main]
-    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: stage2-training-pr-${{ github.event.pull_request.number }}
+  group: stage2-training-${{ github.event.pull_request.number || github.run_id }}
   cancel-in-progress: true
 
 jobs:

@@ -7,6 +7,17 @@ on:
         description: Preserved implementation identifier
         required: true
         type: string
+  workflow_dispatch:
+    inputs:
+      member:
+        description: Preserved implementation identifier
+        required: true
+        type: choice
+        options:
+          - hongzhe
+          - aileen
+          - zizheng
+          - xiaoyu
 
 permissions:
   contents: read

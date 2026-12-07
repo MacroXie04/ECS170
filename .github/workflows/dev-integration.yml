@@ -1,11 +1,7 @@
 name: Dev integration
 
 on:
-  push:
-    branches: [Dev]
-  pull_request:
-    branches: [Dev, main]
-    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
 
 permissions:
   contents: read
