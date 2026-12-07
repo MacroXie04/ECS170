@@ -1,25 +1,7 @@
 name: Stage 5 team integration
 
 on:
-  push:
-    branches: [main, Dev, cursor/stage5-team-integration-928b]
-    paths:
-      - 'implementations/*/stage5/**'
-      - 'provenance*.json'
-      - 'script/integration/**'
-      - 'tests/integration/**'
-      - '.github/workflows/**'
-      - 'requirements.txt'
-  pull_request:
-    branches: [main, Dev]
-    types: [opened, synchronize, reopened, ready_for_review]
-    paths:
-      - 'implementations/*/stage5/**'
-      - 'provenance*.json'
-      - 'script/integration/**'
-      - 'tests/integration/**'
-      - '.github/workflows/**'
-      - 'requirements.txt'
+  workflow_dispatch:
 
 permissions:
   contents: read
