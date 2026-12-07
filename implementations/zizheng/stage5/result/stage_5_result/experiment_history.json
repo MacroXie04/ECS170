@@ -1,0 +1,301 @@
+{
+  "retained": "appnp_l2_features_retained",
+  "decision": "User requested stopping optimization and retaining the highest observed mean test accuracy on December 3, 2026.",
+  "interpretation": "Exploratory comparisons evaluated several model families on different random splits. The retained score is not a new independent confirmation. No individual seed was excluded.",
+  "test_experiments": [
+    {
+      "experiment": "citeseer_initial_200_epochs",
+      "test_summary": {
+        "configuration": "no_dropout",
+        "runs": 10,
+        "seeds": [
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179
+        ],
+        "accuracy": {
+          "mean": 0.6610833333333332,
+          "sd": 0.012711482609178875,
+          "sem": 0.004019723748262522
+        },
+        "macro_precision": {
+          "mean": 0.6588637684422106,
+          "sd": 0.01293827362238214,
+          "sem": 0.0040914413637204855
+        },
+        "macro_recall": {
+          "mean": 0.6610833333333332,
+          "sd": 0.012711482609178808,
+          "sem": 0.0040197237482625
+        },
+        "macro_f1": {
+          "mean": 0.6528056632073571,
+          "sd": 0.012802449997439732,
+          "sem": 0.004048490162232639
+        }
+      }
+    },
+    {
+      "experiment": "citeseer_extended",
+      "test_summary": {
+        "configuration": "hidden32",
+        "runs": 10,
+        "seeds": [
+          270,
+          271,
+          272,
+          273,
+          274,
+          275,
+          276,
+          277,
+          278,
+          279
+        ],
+        "accuracy": {
+          "mean": 0.6574166666666666,
+          "sd": 0.016194468267563954,
+          "sem": 0.005121140522082321
+        },
+        "macro_precision": {
+          "mean": 0.6560327937710345,
+          "sd": 0.018633800935910858,
+          "sem": 0.005892525242365554
+        },
+        "macro_recall": {
+          "mean": 0.6574166666666666,
+          "sd": 0.016194468267563943,
+          "sem": 0.005121140522082317
+        },
+        "macro_f1": {
+          "mean": 0.6496612935212275,
+          "sd": 0.01859091606184431,
+          "sem": 0.005878963854443576
+        }
+      }
+    },
+    {
+      "experiment": "ordinary_gcn_balanced_validation",
+      "test_summary": {
+        "configuration": "hidden64",
+        "runs": 10,
+        "seeds": [
+          370,
+          371,
+          372,
+          373,
+          374,
+          375,
+          376,
+          377,
+          378,
+          379
+        ],
+        "accuracy": {
+          "mean": 0.6648333333333334,
+          "sd": 0.019813170579063337,
+          "sem": 0.0062654746699277375
+        },
+        "macro_precision": {
+          "mean": 0.6630891975352443,
+          "sd": 0.019765446907491966,
+          "sem": 0.006250383119880602
+        },
+        "macro_recall": {
+          "mean": 0.6648333333333334,
+          "sd": 0.019813170579063392,
+          "sem": 0.006265474669927756
+        },
+        "macro_f1": {
+          "mean": 0.6593709979516497,
+          "sd": 0.019975278920787487,
+          "sem": 0.00631673782868386
+        }
+      }
+    },
+    {
+      "experiment": "ordinary_gcn_raw_features",
+      "test_summary": {
+        "selected": "raw_strongreg",
+        "accuracy": {
+          "mean": 0.6635000000000001,
+          "sd": 0.01237156237326375
+        },
+        "runs": 10
+      }
+    },
+    {
+      "experiment": "feature_graph_gcn",
+      "test_summary": {
+        "selected": {
+          "name": "knn10_strength2",
+          "members": [
+            {
+              "name": "knn10_strength2",
+              "offset": 0
+            }
+          ],
+          "mean_val_accuracy": 0.6767514628224001,
+          "mean_val_loss": 1.187991093576866,
+          "seeds": [
+            610,
+            611,
+            612,
+            613,
+            614,
+            615,
+            616,
+            617,
+            618,
+            619
+          ]
+        },
+        "accuracy": {
+          "mean": 0.6554166666666666,
+          "sd": 0.009139268820201163
+        },
+        "runs": 10
+      }
+    },
+    {
+      "experiment": "appnp_l1_features",
+      "test_summary": {
+        "selected": "mlp_a0.1_l20.005_single",
+        "runs": 10,
+        "seeds": [
+          810,
+          811,
+          812,
+          813,
+          814,
+          815,
+          816,
+          817,
+          818,
+          819
+        ],
+        "accuracy": {
+          "mean": 0.6725,
+          "sd": 0.014974257746603934,
+          "sem": 0.004735276074968891
+        },
+        "macro_precision": {
+          "mean": 0.672542305313757,
+          "sd": 0.015203727192016271,
+          "sem": 0.004807840685060757
+        },
+        "macro_recall": {
+          "mean": 0.6725,
+          "sd": 0.014974257746603948,
+          "sem": 0.004735276074968896
+        },
+        "macro_f1": {
+          "mean": 0.6637661711136167,
+          "sd": 0.017581738232127626,
+          "sem": 0.005559833803838548
+        }
+      }
+    },
+    {
+      "experiment": "appnp_l2_features_retained",
+      "test_summary": {
+        "selected": "mlp_l2_l20.05",
+        "runs": 10,
+        "seeds": [
+          1010,
+          1011,
+          1012,
+          1013,
+          1014,
+          1015,
+          1016,
+          1017,
+          1018,
+          1019
+        ],
+        "accuracy": {
+          "mean": 0.6728333333333334,
+          "sd": 0.020276636193132278,
+          "sem": 0.006412035365690381
+        },
+        "macro_precision": {
+          "mean": 0.6702658583937218,
+          "sd": 0.024376423474588047,
+          "sem": 0.007708501938849384
+        },
+        "macro_recall": {
+          "mean": 0.6728333333333334,
+          "sd": 0.020276636193132327,
+          "sem": 0.006412035365690396
+        },
+        "macro_f1": {
+          "mean": 0.6621974976359646,
+          "sd": 0.024698801285980312,
+          "sem": 0.007810446753959357
+        }
+      }
+    },
+    {
+      "experiment": "ordinary_gcn_per_split_tuning",
+      "test_summary": {
+        "runs": 10,
+        "seeds": [
+          1110,
+          1111,
+          1112,
+          1113,
+          1114,
+          1115,
+          1116,
+          1117,
+          1118,
+          1119
+        ],
+        "accuracy": {
+          "mean": 0.653,
+          "sd": 0.013212414663284234,
+          "sem": 0.004178132372658485
+        },
+        "macro_precision": {
+          "mean": 0.6454324200513237,
+          "sd": 0.01582290560689483,
+          "sem": 0.005003642091963651
+        },
+        "macro_recall": {
+          "mean": 0.6530000000000001,
+          "sd": 0.01321241466328424,
+          "sem": 0.004178132372658487
+        },
+        "macro_f1": {
+          "mean": 0.643320034710664,
+          "sd": 0.013500104082749915,
+          "sem": 0.004269107755082799
+        }
+      }
+    }
+  ],
+  "discarded_validation_only_attempts": [
+    "pairwise GCNs",
+    "extra graph feature edges",
+    "feature embeddings",
+    "masked training-label features",
+    "fixed-epoch reference configurations",
+    "multi-scale GCNs",
+    "self-training",
+    "prediction correction",
+    "class-prior adjustments",
+    "deep GCNII",
+    "graph attention",
+    "simplified GCN",
+    "consistency regularization",
+    "hidden batch normalization"
+  ],
+  "cleanup": "Unselected prototype code and intermediate checkpoints removed; selected runs and course GCN ablations retained."
+}

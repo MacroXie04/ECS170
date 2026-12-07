@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "datasets": [
+    {
+      "dataset": "cora",
+      "checkpoints": 22,
+      "status": "passed"
+    },
+    {
+      "dataset": "pubmed",
+      "checkpoints": 22,
+      "status": "passed"
+    },
+    {
+      "dataset": "citeseer_gcn_baseline",
+      "checkpoints": 31,
+      "status": "passed"
+    },
+    {
+      "dataset": "citeseer_appnp",
+      "checkpoints": 10,
+      "status": "passed"
+    }
+  ]
+}

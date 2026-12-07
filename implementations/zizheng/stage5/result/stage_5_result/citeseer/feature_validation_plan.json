@@ -1,0 +1,104 @@
+{
+  "configurations": {
+    "gcn_raw_l20.005": {
+      "backbone": "gcn",
+      "features": "raw",
+      "restart": 0.1,
+      "weight_decay": 0.005,
+      "propagation_dropout": 0.0
+    },
+    "gcn_raw_l20.05": {
+      "backbone": "gcn",
+      "features": "raw",
+      "restart": 0.1,
+      "weight_decay": 0.05,
+      "propagation_dropout": 0.0
+    },
+    "gcn_l2_l20.005": {
+      "backbone": "gcn",
+      "features": "l2",
+      "restart": 0.1,
+      "weight_decay": 0.005,
+      "propagation_dropout": 0.0
+    },
+    "gcn_l2_l20.05": {
+      "backbone": "gcn",
+      "features": "l2",
+      "restart": 0.1,
+      "weight_decay": 0.05,
+      "propagation_dropout": 0.0
+    },
+    "gcn_tfidf_l2_l20.005": {
+      "backbone": "gcn",
+      "features": "tfidf_l2",
+      "restart": 0.1,
+      "weight_decay": 0.005,
+      "propagation_dropout": 0.0
+    },
+    "gcn_tfidf_l2_l20.05": {
+      "backbone": "gcn",
+      "features": "tfidf_l2",
+      "restart": 0.1,
+      "weight_decay": 0.05,
+      "propagation_dropout": 0.0
+    },
+    "mlp_raw_l20.005": {
+      "backbone": "mlp",
+      "features": "raw",
+      "restart": 0.1,
+      "weight_decay": 0.005,
+      "propagation_dropout": 0.0
+    },
+    "mlp_raw_l20.05": {
+      "backbone": "mlp",
+      "features": "raw",
+      "restart": 0.1,
+      "weight_decay": 0.05,
+      "propagation_dropout": 0.0
+    },
+    "mlp_l2_l20.005": {
+      "backbone": "mlp",
+      "features": "l2",
+      "restart": 0.1,
+      "weight_decay": 0.005,
+      "propagation_dropout": 0.0
+    },
+    "mlp_l2_l20.05": {
+      "backbone": "mlp",
+      "features": "l2",
+      "restart": 0.1,
+      "weight_decay": 0.05,
+      "propagation_dropout": 0.0
+    },
+    "mlp_tfidf_l2_l20.005": {
+      "backbone": "mlp",
+      "features": "tfidf_l2",
+      "restart": 0.1,
+      "weight_decay": 0.005,
+      "propagation_dropout": 0.0
+    },
+    "mlp_tfidf_l2_l20.05": {
+      "backbone": "mlp",
+      "features": "tfidf_l2",
+      "restart": 0.1,
+      "weight_decay": 0.05,
+      "propagation_dropout": 0.0
+    }
+  },
+  "seeds": [
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019
+  ],
+  "selection": "Screen on first 3 fixed splits, confirm top 2 on all ten; highest validation macro accuracy",
+  "train_per_class": 20,
+  "test_per_class": 200,
+  "test_used_for_selection": false
+}
