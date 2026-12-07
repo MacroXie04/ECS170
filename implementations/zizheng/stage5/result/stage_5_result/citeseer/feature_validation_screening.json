@@ -1,0 +1,122 @@
+[
+  {
+    "name": "mlp_l2_l20.05",
+    "mean_val_accuracy": 0.677466630935669,
+    "mean_val_loss": 1.2906055847803752,
+    "seeds": [
+      1010,
+      1011,
+      1012
+    ]
+  },
+  {
+    "name": "mlp_tfidf_l2_l20.05",
+    "mean_val_accuracy": 0.6717843015988668,
+    "mean_val_loss": 1.3709766467412312,
+    "seeds": [
+      1010,
+      1011,
+      1012
+    ]
+  },
+  {
+    "name": "gcn_l2_l20.05",
+    "mean_val_accuracy": 0.6695878704388937,
+    "mean_val_loss": 1.323706825574239,
+    "seeds": [
+      1010,
+      1011,
+      1012
+    ]
+  },
+  {
+    "name": "mlp_tfidf_l2_l20.005",
+    "mean_val_accuracy": 0.6673489809036255,
+    "mean_val_loss": 1.1442508300145466,
+    "seeds": [
+      1010,
+      1011,
+      1012
+    ]
+  },
+  {
+    "name": "mlp_raw_l20.05",
+    "mean_val_accuracy": 0.667171577612559,
+    "mean_val_loss": 1.0739221970240276,
+    "seeds": [
+      1010,
+      1011,
+      1012
+    ]
+  },
+  {
+    "name": "mlp_l2_l20.005",
+    "mean_val_accuracy": 0.663994570573171,
+    "mean_val_loss": 1.0978946685791016,
+    "seeds": [
+      1010,
+      1011,
+      1012
+    ]
+  },
+  {
+    "name": "gcn_tfidf_l2_l20.05",
+    "mean_val_accuracy": 0.6638621886571249,
+    "mean_val_loss": 1.2547036409378052,
+    "seeds": [
+      1010,
+      1011,
+      1012
+    ]
+  },
+  {
+    "name": "gcn_raw_l20.05",
+    "mean_val_accuracy": 0.6555657386779785,
+    "mean_val_loss": 1.0816220045089722,
+    "seeds": [
+      1010,
+      1011,
+      1012
+    ]
+  },
+  {
+    "name": "gcn_l2_l20.005",
+    "mean_val_accuracy": 0.6554899017016093,
+    "mean_val_loss": 1.0796104272206624,
+    "seeds": [
+      1010,
+      1011,
+      1012
+    ]
+  },
+  {
+    "name": "gcn_tfidf_l2_l20.005",
+    "mean_val_accuracy": 0.6511501868565878,
+    "mean_val_loss": 1.139501969019572,
+    "seeds": [
+      1010,
+      1011,
+      1012
+    ]
+  },
+  {
+    "name": "mlp_raw_l20.005",
+    "mean_val_accuracy": 0.6496508717536926,
+    "mean_val_loss": 1.1407675743103027,
+    "seeds": [
+      1010,
+      1011,
+      1012
+    ]
+  },
+  {
+    "name": "gcn_raw_l20.005",
+    "mean_val_accuracy": 0.6416518290837606,
+    "mean_val_loss": 1.1339603265126545,
+    "seeds": [
+      1010,
+      1011,
+      1012
+    ]
+  }
+]

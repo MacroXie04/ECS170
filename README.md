@@ -1,4 +1,82 @@
-# ECS 170 — Stage 2 and Stage 3 team implementations
+# ECS 170 — Stage 2, Stage 3, and Stage 5 team implementations
+
+## Stage 5
+
+The four Stage 5 submissions are integrated as separate runnable projects. Their
+original commits remain in Git history, and their source files and committed
+results are preserved byte-for-byte. Each project keeps its own GCN, splits,
+and evaluation code; the shared root is not assigned to one member.
+
+| Member | Stage 5 project | Source PR | Source commit |
+|---|---|---|---|
+| Hongzhe Xie | [implementations/hongzhe/stage5](implementations/hongzhe/stage5) | [#16](https://github.com/MacroXie04/ECS170/pull/16) | `2bd6331` |
+| Xiaoyu Feng | [implementations/xiaoyu/stage5](implementations/xiaoyu/stage5) | [#17](https://github.com/MacroXie04/ECS170/pull/17) | `f402890` |
+| Zizheng Wang | [implementations/zizheng/stage5](implementations/zizheng/stage5) | [#18](https://github.com/MacroXie04/ECS170/pull/18) | `c56fee6` |
+| Aileen Zheng | [implementations/aileen/stage5](implementations/aileen/stage5) | [#19](https://github.com/MacroXie04/ECS170/pull/19) | `1e7ced0` |
+
+Each directory contains its source branch tree except the inherited
+`implementations/` archives, which already exist at the repository root.
+Supporting base classes are included because the Stage 5 code imports them.
+Nested workflow files are historical copies and are not active workflows.
+
+PR #18 does not merge cleanly into `main`. Its branch still carries Zizheng's
+Stage 4 tree, and a direct merge conflicts on `.gitignore`,
+`local_code/stage_4_code/Dataset_Loader.py`, `local_code/stage_4_code/Method_RNN.py`,
+and `script/stage_4_script/README.md`. Those root files stay as they are on
+`main`. Zizheng's copies stay byte-for-byte inside
+`implementations/zizheng/stage5/`. PRs #16, #17, and #19 are mergeable, but
+they use the same Stage 5 paths, so they are isolated the same way instead of
+being copied onto the shared root.
+
+`provenance_stage5.json` records all 2,170 imported files and source commits.
+The Stage 2 manifest (350 files) and Stage 3 manifest (1,458 files) remain
+intact. Verify all three with:
+
+```bash
+python script/integration/verify_sources.py --check-history
+python script/integration/verify_sources.py --manifest provenance_stage3.json --check-history
+python script/integration/verify_sources.py --manifest provenance_stage5.json --check-history
+```
+
+### Reproduce Stage 5
+
+Install the root `requirements.txt` using Python 3.13. Keep archived source
+snapshots unchanged by copying the selected project into the ignored `runs/`
+directory before training. Place the instructor `node` and `link` files under
+that copy's `data/stage_5_data/<dataset>/`. Hongzhe's entry point instead reads
+`stage_5_data.zip` through `--data-zip`. For example, from the repository root:
+
+```bash
+mkdir -p runs/stage5
+cp -R implementations/xiaoyu/stage5 runs/stage5/xiaoyu
+cd runs/stage5/xiaoyu
+python script/stage_5_script/script_gcn.py --dataset cora
+```
+
+Use a new destination for each copy. The commands below are relative to that
+member's copied project root; see each original README for full settings.
+
+| Member | Commands |
+|---|---|
+| Hongzhe | `python run_stage5.py --data-zip /path/to/stage_5_data.zip --output-dir result/fresh_stage5 --device cpu` |
+| Xiaoyu | `python script/stage_5_script/script_gcn.py --dataset cora` (also `citeseer` and `pubmed`) |
+| Zizheng | `python script/stage_5_script/script_gcn.py --phase train --output result/fresh_stage5` |
+| Aileen | `python script_gcn.py cora` from `script/stage_5_script/` (also `citeseer`, `pubmed`, or `all`) |
+
+The original experimental protocols remain unchanged. This merge does not rerun
+full training or create new official benchmark scores. The instructor citation
+files are not in Git.
+
+### Stage 5 checks
+
+The Stage 5 integration workflow verifies all three source manifests and their
+ancestry, parses every Stage 5 Python file, runs Zizheng's original Stage 5
+unit tests, and smoke-tests Hongzhe, Xiaoyu, and Aileen on synthetic graphs.
+Those smoke runs check that training and evaluation execute. They are not
+accuracy benchmarks. Zizheng's `--smoke` command still needs the instructor
+files, so CI uses his unit tests instead. CI installs the root CPU stack
+(Python 3.13.12 and `requirements.txt`); it does not switch to the separate
+pins recorded inside the member projects.
 
 ## Stage 3
 

@@ -1,0 +1,138 @@
+{
+  "dataset": "cora",
+  "configuration": "no_edges",
+  "seed": 172,
+  "smoke": false,
+  "model_settings": {
+    "input_size": 1433,
+    "class_count": 7,
+    "hidden_size": 16,
+    "depth": 2,
+    "dropout": 0.5
+  },
+  "use_edges": false,
+  "optimizer": "Adam",
+  "learning_rate": 0.01,
+  "first_layer_l2": 0.0005,
+  "max_epochs": 200,
+  "patience": 30,
+  "checkpoint_rule": "minimum validation cross-entropy",
+  "best_epoch": 179,
+  "epochs_run": 200,
+  "validation": {
+    "epoch": 179,
+    "train_objective": 0.7776206731796265,
+    "train_loss": 0.19457876682281494,
+    "val_loss": 1.4443652629852295,
+    "train_accuracy": 1.0,
+    "val_accuracy": 0.5299999713897705
+  },
+  "training_seconds": 2.241243208,
+  "split_sizes": {
+    "train": 140,
+    "val": 500,
+    "test": 1050
+  },
+  "statistics": {
+    "nodes": 2708,
+    "features": 1433,
+    "classes": 7,
+    "input_link_rows": 5429,
+    "undirected_edges_without_self_loops": 5278,
+    "source_sha256": {
+      "node": "b8ebed0fd45e53995abafd1b70cf6a9fcc8f86abc5826d69b97fe6ca46e9c8ee",
+      "link": "ec1a372391b7f0f60a6aff0084e8abd8f19f0faa7e1f2441a41c492042d5945e"
+    }
+  },
+  "classes": [
+    "Case_Based",
+    "Genetic_Algorithms",
+    "Neural_Networks",
+    "Probabilistic_Methods",
+    "Reinforcement_Learning",
+    "Rule_Learning",
+    "Theory"
+  ],
+  "threads": 2,
+  "environment": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "sklearn": "1.6.1",
+    "device": "cpu"
+  },
+  "test": {
+    "accuracy": 0.5685714285714286,
+    "macro_precision": 0.58290174959015,
+    "macro_recall": 0.5685714285714285,
+    "macro_f1": 0.5660239050325201,
+    "confusion_matrix": [
+      [
+        74,
+        1,
+        9,
+        9,
+        13,
+        30,
+        14
+      ],
+      [
+        3,
+        95,
+        10,
+        0,
+        23,
+        13,
+        6
+      ],
+      [
+        2,
+        11,
+        88,
+        8,
+        22,
+        9,
+        10
+      ],
+      [
+        11,
+        6,
+        34,
+        69,
+        2,
+        9,
+        19
+      ],
+      [
+        5,
+        11,
+        8,
+        7,
+        106,
+        4,
+        9
+      ],
+      [
+        7,
+        3,
+        6,
+        5,
+        7,
+        108,
+        14
+      ],
+      [
+        4,
+        4,
+        18,
+        10,
+        13,
+        44,
+        57
+      ]
+    ],
+    "loss": 1.3826099634170532
+  },
+  "input_representation": "dense"
+}

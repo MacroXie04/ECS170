@@ -1,0 +1,40 @@
+{
+  "final": {
+    "configuration": "appnp64_l2",
+    "runs": 10,
+    "seeds": [
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019
+    ],
+    "accuracy": {
+      "mean": 0.6728333333333334,
+      "sd": 0.020276636193132278,
+      "sem": 0.006412035365690381
+    },
+    "macro_precision": {
+      "mean": 0.6702658583937218,
+      "sd": 0.024376423474588047,
+      "sem": 0.007708501938849384
+    },
+    "macro_recall": {
+      "mean": 0.6728333333333334,
+      "sd": 0.020276636193132327,
+      "sem": 0.006412035365690396
+    },
+    "macro_f1": {
+      "mean": 0.6621974976359646,
+      "sd": 0.024698801285980312,
+      "sem": 0.007810446753959357
+    }
+  },
+  "ablations": [],
+  "selection_note": "Retained after exploratory comparisons at the user's request; not a fresh confirmatory benchmark"
+}
